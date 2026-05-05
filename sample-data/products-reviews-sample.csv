@@ -1,0 +1,11 @@
+product_name,category,brand,price,discount_percentage,final_price,rating,review_count,sales_count,review_text,review_title,reviewer_name,review_date,helpful_votes
+Pulse Earbuds,Electronics,SonicWave,2999,20,2399.2,4.4,128,860,Great battery backup and balanced sound.,Impressive sound,Aditi,2026-04-12,11
+Pulse Earbuds,Electronics,SonicWave,2999,20,2399.2,4.0,128,860,Comfortable fit for long use.,Good for daily calls,Rahul,2026-04-16,6
+Linen Lamp,Home Decor,North Nest,1899,15,1614.15,4.7,54,230,Looks premium on the side table.,Beautiful finish,Sneha,2026-04-03,4
+Trail Runner Shoes,Fashion,PeakRoad,4599,35,2989.35,3.8,76,512,Very light but the sole could be softer.,Lightweight pair,Arjun,2026-04-10,7
+Trail Runner Shoes,Fashion,PeakRoad,4599,35,2989.35,2.4,76,512,Grip felt weak on wet roads.,Not for rainy runs,Vikram,2026-04-21,5
+ChefMate Pan,Kitchen,UrbanCook,2499,25,1874.25,4.9,91,412,Non-stick quality is excellent.,Worth the price,Meera,2026-04-07,12
+StudyGlow Lamp,Furniture,LumaDesk,1599,10,1439.1,4.1,33,176,Brightness levels are useful for late-night work.,Helpful desk lamp,Priya,2026-04-13,3
+FitTrack Watch,Electronics,MoveX,6999,30,4899.3,4.6,144,920,Step tracking and battery both feel reliable.,Solid fitness watch,Neeraj,2026-04-18,18
+FitTrack Watch,Electronics,MoveX,6999,30,4899.3,4.5,144,920,Display is bright even outdoors.,Excellent visibility,Shalini,2026-04-25,9
+Aura Bottle,Lifestyle,PureSip,999,5,949.05,0,0,145,,,,0
